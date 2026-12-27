@@ -1,0 +1,7 @@
+# build artefacts: executables, tests, screenshots, release archives
+build/
+*.o
+*.obj
+*.pdb
+*.ppm
+*.bmp
